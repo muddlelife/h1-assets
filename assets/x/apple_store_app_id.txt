@@ -1,2 +1,4 @@
 com.atebits.Tweetie2
 ai.x.GrokApp
+co.anysphere.sand
+co.anysphere.cursor

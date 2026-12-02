@@ -9,3 +9,6 @@ money.x.com
 console.x.com
 pscp.tv
 x.ai
+cursor.com
+cursor.sh
+spacexsi.com

@@ -1,1 +1,2 @@
-grok-build
+Grok Bot Desktop
+Grok Build Desktop

@@ -1,3 +1,5 @@
+Grok Bot Desktop
+Grok Build Desktop
 basecamp-setup.exe
 Basecamp.app
 HEY.app
@@ -16,5 +18,3 @@ npm CLI
 Spotify desktop application (Windows and Mac)
 Save to Spotify CLI
 Rockstar Games Launcher
-Exodus Desktop Wallet
-406056744
