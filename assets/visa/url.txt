@@ -168,3 +168,4 @@ https://ebctest.cybersource.com/apm
 https://ebctest.cybersource.com/devicemanagement
 https://ebc2test.cybersource.com/currencyconversion
 lac-visa-payments-day.visa.com
+https://ebctest.cybersource.com/sps/v1/seller

@@ -1,2 +1,3 @@
+grok-build-cli
 Grok Bot Desktop
 Grok Build Desktop

@@ -45,3 +45,18 @@ com.spotify.s4a
 com.spotify.music
 com.spotify.kids
 fm.anchor.android
+https://play.google.com/store/apps/details?id=com.sixgroup.debixplus
+https://play.google.com/store/apps/details?id=com.sixgroup.id&hl=en_US&pli=1
+https://play.google.com/store/apps/details?id=es.grupobme.bmeconecta
+com.immediasemi.android.blink
+com.ring.neighborhoods
+com.ringapp
+https://play.google.com/store/apps/details?id=com.worldcoin
+com.bykea.pk
+com.bykea.pk.partner
+com.trip.android
+https://play.google.com/store/apps/details?id=com.bybit.app&hl=en
+https://play.google.com/store/apps/details?id=com.tcx.sipphone14
+com.audible.application
+com.einnovation.temu
+Netflix Mobile Application for Android
