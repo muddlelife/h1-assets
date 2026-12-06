@@ -3,3 +3,7 @@ https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/rwsca
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/mdvm
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/pns
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/status-lists
+https://pid-provider.bundesdruckerei.de/
+https://pidp-tsl.pid-provider.bundesdruckerei.de/
+https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/
+https://preprod.pid-provider.bundesdruckerei.de/
