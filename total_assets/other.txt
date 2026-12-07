@@ -112,4 +112,39 @@ Okta
 VPN
 Wrapped
 DRM (Digital Rights Management) System
-Any host/web property verified to be owned by Twilio et al.
+FIles.com REST API
+Files.com SDKs and MCP
+Files.com Mobile App
+Other Acronis Domains
+Acronis Cyber Infrastructure
+Burp Suite DAST
+Other Semrush Related Asset
+Leaked/Сompromised Employee accounts
+Other APK Assets
+Other Hardware Assets
+MIUI OS for Xiaomi Phone
+Enjin Blockchain
+Grammarly Browser Extensions
+Capture the Flag
+Superhuman Go
+Coda Chrome Extension
+Superhuman Mail Desktop App
+Superhuman Mail Chrome Extension
+Any other Epic games owned asset not listed in the out of scope section
+EpicOnlineServices
+v1staging.kidswebservices.com 
+v1. kidswebservices.com
+Zenserver
+EpicGamesLauncher v2
+Steam Servers
+Steam Client
+Software Supply Chain
+Elastic Credentials
+Subdomain takeover
+All Other BitMEX Assets
+Databricks Free Edition
+Open Scope
+Lakebase-Supported extensions
+com.affirm.internal.hackerone
+CrowdStrike public infrastructure
+Faucets
