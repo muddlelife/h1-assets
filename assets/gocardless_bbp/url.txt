@@ -3,7 +3,9 @@ pay-sandbox.gocardless.com
 api-sandbox.gocardless.com
 connect-sandbox.gocardless.com
 oauth-sandbox.gocardless.com
+xero-sandbox.gocardless.com
 ob.gocardless.com
 payer-details-sandbox.gocardless.com
+gc4x-api-sandbox.gocardless.com
 manage-sandbox.gocardless.com
 docs.gocardless.com
