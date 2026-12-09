@@ -9,7 +9,6 @@ VS Code Plugin
 MongoDB Connectors
 MongoDB Atlas
 MongoDB Server
-MongoDB IntelliJ Plugin
 MongoDB Partner Integrations
 MongoDB MCP Server
 MongoDB Assistant
