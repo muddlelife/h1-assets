@@ -10,3 +10,4 @@
 *.superbet.gr
 *.super.xyz
 *.maxbet.ro
+*.napoleongames.ro
