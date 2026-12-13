@@ -112,3 +112,39 @@ Okta
 VPN
 Wrapped
 DRM (Digital Rights Management) System
+github.com/deriv-com
+All Assets (other than Blinkit)
+Tier 2
+Tier 1
+Tier 3
+Data Protection Program
+*.advisorsolutions.gs.com
+*.folioclient.com
+*.foliofn.com
+*.folioidentity.com
+*.folioinstitutional.com
+*.nnip.com
+*.nextcapital.com
+Other Dyson Assets
+Github findings
+FIles.com REST API
+Files.com SDKs and MCP
+Files.com Mobile App
+Other Acronis Domains
+Acronis Cyber Infrastructure
+Customer Portal
+Customer Connected Domain
+HubSpot Sales Office 365 add-in
+Other HubSpot-owned (sub)domains not listed as Out of Scope
+ColorOS
+Low Level Properties and Test environment
+Neon-supported extensions
+Dia Assistant
+WHOOP 4.0 STRAP
+join.whoop.com
+WHOOP 5.0/MG STRAP
+com.valmo.rider
+NetScaler Gateway
+NetScaler ADC
+NetScaler AAA
+Deposit/Withdraw

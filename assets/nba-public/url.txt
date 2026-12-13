@@ -8,7 +8,6 @@ id.nba.com
 stats-trafficcop-prod.nba.com
 cdn.nba.com
 stats.nba.com
-identity.nba.com
 www.wnba.com
 teamportal.nba.com
 cweb-ott.nba.com
@@ -74,10 +73,6 @@ cweb-ott-devint.nba.com
 cweb-ott-qa.nba.com
 cweb-ott-uat-uc.nba.com
 cweb-ott-uc.nba.com
-identity-uat.nba.com
-identity-qa.nba.com
-identity-ng.nba.com
-identity-dev.nba.com
 manage-dev.nba.com
 manage-teams-dev.nba.com
 manage-teams-qa.nba.com
@@ -165,7 +160,6 @@ auth-identity-dev-ping.nba.com
 auth-identity-ping.nba.com
 auth-identity-qa-ping.nba.com
 auth-identity-uat-ping.nba.com
-identity-ping.nba.com
 identity-server-dev.nba.com
 identity-server-ping-dev.nba.com
 identity-server-ping-qa.nba.com
@@ -441,7 +435,6 @@ comets.wnba.com
 comets-dev.wnba.com
 comets-qa.wnba.com
 dev.stats.wnba.com
-identity.wnba.com
 lineemup.wnba.com
 lineemup-dev.wnba.com
 login.wnba.com
