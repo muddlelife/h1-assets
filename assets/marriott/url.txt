@@ -46,3 +46,4 @@ joinmarriottbonvoy.com
 wechat.api.marriott.com
 https://gatewaydsapprd.marriott.com/v1/
 hotshoppeservices.com
+glpp.marriott.com
