@@ -10,7 +10,6 @@ Stripe Radar
 Stripe Sigma
 Stripe Atlas
 Stripe SDKs
-Stripe Open Source
 Stripe Apps
 Stripe Payment Links
 Stripe Invoicing
@@ -27,10 +26,10 @@ Tap to Pay (Android)
 Tap to Pay (iOS)
 Sandboxes
 Organizations
-Smokescreen Open Source Project
 Munkisrv Open Source Project
-Stripe CLI
 Stripe Projects
 Stripe fiat-to-crypto onramp
 Global Payouts
 Customer Portal
+Stripe Retained Developer Tools
+Stripe-supported Connectors

@@ -13,6 +13,7 @@ com.tinder
 com.coinbase.android
 org.toshi
 com.tumblr
+io.coinmate.app.android
 com.bitstrips.imoji
 com.snapchat.android
 com.yelp.android.biz
@@ -45,49 +46,21 @@ com.spotify.s4a
 com.spotify.music
 com.spotify.kids
 fm.anchor.android
-com.affirm.central.audit
-play.google.com/store/apps/details?id=com.crowdstrike.falconmobile
-co.mona.android
-fi.spankki
-com.remitly.androidapp
-com.logitech.ueboom
-com.logitech.circle
-com.streamlabs.slobsrc
-com.streamlabs
-com.logitech.logue
-com.yahoo.mobile.client.android.flickr
-com.mercadopago.wallet
-com.mercadolibre
-com.mercadoenvios.driver
-com.mercadoenvios.crowdsourcing
-com.mercadoenvios.logistics
-com.mercadolibre.android.mplay_tv
-com.creditkarma.mobile
-com.creditkarma.mobile.international
-com.urbanclap.provider
-com.urbanclap.urbanclap
-com.fanduel.android.self
-com.fanduel.sportsbook
-com.fanduel.casino
-com.fanduel.racing
-com.frontapp.mobile
-com.instacart.client
-via.rider
- com.citymapper.app.release
-ridewithvia.neoridelittlerock
-ridewithvia.par.piercetransit
-com.coinspot.app
-Android Box Mobile App
-com.meesho.supply
-com.valmo.valmo
-com.valmo.ops
-dif.tech.plata
-com.robinhood.android
-com.robinhood.gateway
-com.robinhood.money
-net.bitstamp.app
-com.robinhood.global Android
-com.dd.doordash
-com.authy.authy
-dk.royalarena.app
-SUPERAPP (AOS)
+com.zhiliaoapp.musically
+com.ss.android.ugc.trill
+com.ss.android.ugc.now
+com.tiktok.tv
+com.zhiliao.musically.livewallpaper
+com.tiktokshop.seller
+Citrix Secure Access client for Android
+com.grindrapp.android
+com.stripe.android.dashboard
+com.wellsfargo.ceomobile
+com.wf.wellsfargomobile
+com.hilton.android.hhonors
+com.corporatetools.phoneservice
+com.ripio.android
+com.deribit
+notion.id
+com.abercrombie.abercrombie
+com.abercrombie.hollister

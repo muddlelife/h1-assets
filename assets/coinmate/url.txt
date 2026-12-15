@@ -1,0 +1,2 @@
+coinmate.io
+https://coinmate.io/api
