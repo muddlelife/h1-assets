@@ -113,97 +113,17 @@ VPN
 Wrapped
 DRM (Digital Rights Management) System
 github.com/deriv-com
-Other Asset (Campaigns)
-Intellectual Property on Public Domains
-Citrix Secure Access client for Windows
-Citrix Secure Access client for iOS
-Citrix Secure Access client for Linux
-Citrix End Point Analysis (EPA) client for Linux
-Citrix End Point Analysis (EPA) client for Windows
-Stripe Payments
-Stripe Checkout
-Stripe Connect
-Stripe Terminal
-Stripe Billing
-Stripe Elements
-Stripe Dashboard
-Stripe Issuing
-Stripe Radar
-Stripe Sigma
-Stripe Atlas
-Stripe SDKs
-Stripe Apps
-Stripe Payment Links
-Stripe Invoicing
-Stripe Financial Connections
-Stripe Revenue Recognition
-Stripe Identity
-Stripe Climate
-Stripe Data Pipeline
-Stripe Tax
-Stripe Capital
-Stripe Treasury
-Stripe for Visual Studio Code
-Tap to Pay (Android)
-Tap to Pay (iOS)
-Sandboxes
-Organizations
-Munkisrv Open Source Project
-Stripe Projects
-Stripe fiat-to-crypto onramp
-Global Payouts
-Customer Portal
-Stripe Retained Developer Tools
-Stripe-supported Connectors
-Any public (Internet-facing) infrastructure owned and operated by Palantir.
-Any public cloud (e.g. Amazon AWS, Microsoft Azure) resource or infrastructure operated and managed by Palantir.
-Wickr Pro/Wickr Me (all related technical components) (up to)
-Wickr Pro Android
-Wickr Pro iOS
-Wickr Pro Linux
-Wickr Me iOS
-Wickr Me Android
-Wickr Me Linux
-Wickr Me OS X
-Wickr Pro OS X
-Wickr Pro Windows
-Wickr Me Windows
-Hilton Franchised Properties
-Hilton Third Party Applications - *.hilton.com
-Managed Property Assets
-Website Hosting platform (customer containers, shared database, host servers)
-Enterprise Edition Products and Tools
-Evergreen
-MongoDB Owned GitHub Repositories
-Cluster-To-Cluster sync
-Compass
-Relational Migrator
-MongoDB Shell
-VS Code Plugin
-MongoDB Connectors
-MongoDB Atlas
-MongoDB Server
-MongoDB Partner Integrations
-MongoDB MCP Server
-MongoDB Assistant
-Jira Projects
-Atlas Charts
-Atlas IAM
-Atlas Data Federation
-Atlas Payments/Billing
-MongoDB Atlas Agent Engine 
-MongoDB Atlas Agent Engine CLI and First Party Libraries
-Atlas Infinite
-Web3 - Smart Contracts Scope
-Tier 1
+All Assets (other than Blinkit)
 Tier 2
-Notion Frontend
-Product API
-Public API
-Notion Integrations
-Privilege Escalation
-Notion Authentication
-Github Repositories or other public artifacts owned by makenotion
-Notion MCP
-831287358355275877
-961114489414094898
+Tier 1
+Tier 3
+Data Protection Program
+*.advisorsolutions.gs.com
+*.folioclient.com
+*.foliofn.com
+*.folioidentity.com
+*.folioinstitutional.com
+*.nnip.com
+*.nextcapital.com
+Other Dyson Assets
+Github findings

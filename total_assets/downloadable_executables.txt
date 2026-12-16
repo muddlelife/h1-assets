@@ -19,7 +19,3 @@ npm CLI
 Spotify desktop application (Windows and Mac)
 Save to Spotify CLI
 Rockstar Games Launcher
-doppler
-Drivers
-Database Tools
-Notion Desktop App
