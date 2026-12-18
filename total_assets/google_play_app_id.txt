@@ -46,13 +46,17 @@ com.spotify.s4a
 com.spotify.music
 com.spotify.kids
 fm.anchor.android
-com.whatnot_mobile
-com.newegg.app
-ca.koho
-https://play.google.com/store/apps/details?id=com.moonpay
-com.dd.doordash
-com.authy.authy
-dk.royalarena.app
-com.wolt.android
-com.wolt.courierapp
-d-you Wallet Android Test
+com.zhiliaoapp.musically
+com.ss.android.ugc.trill
+com.ss.android.ugc.now
+com.tiktok.tv
+com.zhiliao.musically.livewallpaper
+com.tiktokshop.seller
+com.ripio.android
+com.deribit
+notion.id
+com.abercrombie.abercrombie
+com.abercrombie.hollister
+om.vodafone.mva
+com.boozt
+com.booztlet
