@@ -113,49 +113,39 @@ VPN
 Wrapped
 DRM (Digital Rights Management) System
 github.com/deriv-com
-Figma Atlassian App
-Figma Desktop App
-Figma iOS and Android apps
-Figma Slack App
-Figma for Microsoft Teams
-Figma Weave
-Other Asset (Campaigns)
-Intellectual Property on Public Domains
-Enterprise Edition Products and Tools
-Evergreen
-MongoDB Owned GitHub Repositories
-Cluster-To-Cluster sync
-Compass
-Relational Migrator
-MongoDB Shell
-VS Code Plugin
-MongoDB Connectors
-MongoDB Atlas
-MongoDB Server
-MongoDB Partner Integrations
-MongoDB MCP Server
-MongoDB Assistant
-Jira Projects
-Atlas Charts
-Atlas IAM
-Atlas Data Federation
-Atlas Payments/Billing
-MongoDB Atlas Agent Engine 
-MongoDB Atlas Agent Engine CLI and First Party Libraries
-Atlas Infinite
-Web3 - Smart Contracts Scope
-Tier 1
-Tier 2
-Notion Frontend
-Product API
-Public API
-Notion Integrations
-Privilege Escalation
-Notion Authentication
-Github Repositories or other public artifacts owned by makenotion
-Notion MCP
-831287358355275877
-961114489414094898
-Any public cloud resource or infrastructure operated and managed by REI.
-Android & iOS App for REI Customers
-Vercel sandbox
+Other Dyson Assets
+Github findings
+FIles.com REST API
+Files.com SDKs and MCP
+Files.com Mobile App
+Other Acronis Domains
+Acronis Cyber Infrastructure
+Burp Suite DAST
+Other Semrush Related Asset
+Leaked/Сompromised Employee accounts
+Other APK Assets
+Other Hardware Assets
+MIUI OS for Xiaomi Phone
+Grammarly Browser Extensions
+Capture the Flag
+Superhuman Go
+Coda Chrome Extension
+Superhuman Mail Desktop App
+Superhuman Mail Chrome Extension
+Any other Epic games owned asset not listed in the out of scope section
+EpicOnlineServices
+v1staging.kidswebservices.com 
+v1. kidswebservices.com
+Zenserver
+EpicGamesLauncher v2
+Steam Servers
+Steam Client
+Software Supply Chain
+Elastic Credentials
+Subdomain takeover
+All Other BitMEX Assets
+Databricks Free Edition
+Open Scope
+Lakebase-Supported extensions
+com.affirm.internal.hackerone
+CrowdStrike public infrastructure
