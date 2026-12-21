@@ -113,3 +113,27 @@ VPN
 Wrapped
 DRM (Digital Rights Management) System
 github.com/deriv-com
+Other
+Customer Portal
+Customer Connected Domain
+HubSpot Sales Office 365 add-in
+Other HubSpot-owned (sub)domains not listed as Out of Scope
+ColorOS
+Low Level Properties and Test environment
+Neon-supported extensions
+Dia Assistant
+WHOOP 4.0 STRAP
+join.whoop.com
+WHOOP 5.0/MG STRAP
+com.valmo.rider
+NetScaler Gateway
+NetScaler ADC
+NetScaler AAA
+Deposit/Withdraw
+*.rhinternal.net
+*.robinhood.com
+*.robinhood.net
+*.say.rocks
+*.saytechnologies.com
+Tier 3
+Any host/web property verified to be owned by Twilio et al.

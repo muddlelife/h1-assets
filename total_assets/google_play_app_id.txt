@@ -46,3 +46,40 @@ com.spotify.s4a
 com.spotify.music
 com.spotify.kids
 fm.anchor.android
+com.whatnot_mobile
+com.newegg.app
+ca.koho
+https://play.google.com/store/apps/details?id=com.moonpay
+HubSpot Android Mobile App
+com.coloros.video
+com.heytap.browser
+com.heytap.cloud
+com.heytap.health.international
+com.heytap.market
+com.heytap.themestore
+com.heytap.xgame
+com.oplus.account
+com.oplus.themestore
+com.oppo.market
+com.oppo.quicksearchbox
+com.heytap.store
+com.heytap.mall
+com.oppo.store
+com.whoop.android
+COUPANG (AOS)
+COUPANG EATS (AOS)
+COUPANG LIVE CREATOR (AOS)
+COUPANG PLAY (AOS)
+SUPERAPP (AOS)
+Rocket Now (Android)
+com.meesho.supply
+com.valmo.valmo
+com.valmo.ops
+dif.tech.plata
+com.robinhood.android
+com.robinhood.gateway
+com.robinhood.money
+net.bitstamp.app
+com.robinhood.global Android
+com.dd.doordash
+com.authy.authy
