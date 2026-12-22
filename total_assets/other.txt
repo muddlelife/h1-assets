@@ -62,9 +62,6 @@ GitLab for Jira Cloud
 Tier 1 Assets
 Tier 2 Assets
 Tier 3 Assets
-Recon Data
-*.uberinternal.com
-*ubereats.com
 *.sc-corp.net
 Tier A - Core Assets
 Tier B - Non Core (Bitmoji, Playcanvas)
@@ -113,7 +110,25 @@ VPN
 Wrapped
 DRM (Digital Rights Management) System
 github.com/deriv-com
-Other
+All Assets (other than Blinkit)
+Tier 2
+Tier 1
+Tier 3
+Data Protection Program
+Eno® Browser Extension
+*.capitalone.com
+*.capitaloneshopping.com
+Capital One Shopping Browser Extension
+*.capitalonegslbex.com
+*.capitalone.ca
+https://apps.facebook.com/pokerheat
+https://apps.facebook.com/vegas_downtown_slots
+https://apps.facebook.com/pearls-peril
+1474700 (Steam app id)
+Tier 1 Studios
+Tier 2
+Tier 3
+Tier 1
 Customer Portal
 Customer Connected Domain
 HubSpot Sales Office 365 add-in
@@ -125,15 +140,3 @@ Dia Assistant
 WHOOP 4.0 STRAP
 join.whoop.com
 WHOOP 5.0/MG STRAP
-com.valmo.rider
-NetScaler Gateway
-NetScaler ADC
-NetScaler AAA
-Deposit/Withdraw
-*.rhinternal.net
-*.robinhood.com
-*.robinhood.net
-*.say.rocks
-*.saytechnologies.com
-Tier 3
-Any host/web property verified to be owned by Twilio et al.

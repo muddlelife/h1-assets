@@ -168,10 +168,6 @@ identity-server-ping.nba.com
 identity-server-qa.nba.com
 identity-server-uat.nba.com
 identity-server.nba.com
-login-dev.nba.com
-login-qa.nba.com
-login-uat.nba.com
-login.nba.com
 stats-dev.nba.com
 stats-trafficcop-aws-dev.nba.com
 stats-trafficcop-aws-prod-east1.nba.com
@@ -437,10 +433,6 @@ comets-qa.wnba.com
 dev.stats.wnba.com
 lineemup.wnba.com
 lineemup-dev.wnba.com
-login.wnba.com
-login-dev.wnba.com
-login-qa.wnba.com
-login-uat.wnba.com
 pata.wnba.com
 playbook.wnba.com
 tue.wnba.com
