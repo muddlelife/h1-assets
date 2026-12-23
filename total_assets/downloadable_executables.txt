@@ -19,7 +19,6 @@ npm CLI
 Spotify desktop application (Windows and Mac)
 Save to Spotify CLI
 Rockstar Games Launcher
-HyprUnlock.exe
-HYPR Workforce Access.app
-Dia on Windows
-Dia on MacOS
+Drivers
+Database Tools
+Notion Desktop App
