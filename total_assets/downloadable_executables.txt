@@ -5,7 +5,6 @@ basecamp-setup.exe
 Basecamp.app
 HEY.app
 hey-mail
-https://salesforce.quip.com/blog/desktop
 Lens Studio
 UniFi Network Application
 UCRM

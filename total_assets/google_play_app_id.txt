@@ -8,7 +8,6 @@ ai.x.grok
 ai.x.grok.bot
 com.basecamp.bc3
 com.basecamp.hey
-com.Slack
 com.tinder
 com.coinbase.android
 org.toshi
@@ -50,13 +49,14 @@ com.application.zomato
 com.grofers.customerapp
 com.blinkit.bistro
 com.application.zomato.district
-https://play.google.com/store/apps/details?id=com.moonpay
-com.wellsfargo.ceomobile
-com.wf.wellsfargomobile
-com.hilton.android.hhonors
+com.wealthsimple
+com.wealthsimple.predict
 com.corporatetools.phoneservice
 com.ripio.android
 com.deribit
 notion.id
 com.abercrombie.abercrombie
 com.abercrombie.hollister
+om.vodafone.mva
+com.boozt
+com.booztlet

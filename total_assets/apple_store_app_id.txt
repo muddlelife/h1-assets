@@ -10,9 +10,6 @@ co.anysphere.sand
 co.anysphere.cursor
 com.basecamp.bc3-ios
 com.hey.app.ios
-com.tinyspeck.chatlyio
-com.slack.slackmdm
-https://apps.apple.com/us/app/quip-docs-chat-sheets/id647922896
 547702041
 org.toshi.distribution
 com.vilcsak.bitcoin2
@@ -50,12 +47,13 @@ com.anchorfminc.Anchor
 960335206
 6670203019
 6670536058
-https://apps.apple.com/app/id1635031432
-com.wf.mobilebanking
-com.wf.ceomobile
-id635150066
+com.wealthsimple.wealthsimple
+com.wealthsimple.predict
 1565428192
 com.ripio.ios
 1293674041
 339041767
 383915209
+1589071345
+com.boozt.app
+com.boozt.booztlet
