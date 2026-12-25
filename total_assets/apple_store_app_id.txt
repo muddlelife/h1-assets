@@ -49,11 +49,24 @@ com.anchorfminc.Anchor
 6670536058
 com.wealthsimple.wealthsimple
 com.wealthsimple.predict
-1565428192
-com.ripio.ios
-1293674041
-339041767
-383915209
-1589071345
-com.boozt.app
-com.boozt.booztlet
+iOS Playstation App
+878577184
+1080248000
+835599320
+1235601864
+641062073
+1591003012
+Starbucks China iOS
+Starbucks Japan iOS
+com.nbaimd.gametime.universal
+https://apps.apple.com/sg/app/syfe-stay-invested/id1497156434
+https://apps.apple.com/us/app/verily-me/id6448808133
+HubSpot iOS Mobile App
+com.whoop.iphone
+COUPANG (IOS)
+COUPANG EATS (IOS)
+COUPANG LIVE CREATOR (IOS)
+COUPANG PLAY (IOS)
+SUPERAPP (IOS)
+Rocket Now (iOS)
+Rocket Pay (iOS)
