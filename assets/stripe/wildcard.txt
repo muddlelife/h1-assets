@@ -1,3 +1,4 @@
 *.lemonsqueezy.com
 *.bridge.xyz
 *.metronome.com
+*.link.com
