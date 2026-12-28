@@ -1,6 +1,4 @@
 com.clearme.clearapp
-com.larksuite.suite
-com.wisdomtree.wtprime
 com.oplus.games
 com.heytap.music
 com.heytap.pictorial
