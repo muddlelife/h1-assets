@@ -173,3 +173,5 @@ atmlocatoradmin.visaonline.com
 feeschedule.visaonline.com
 indiairf.visaonline.com
 virpcm.visaonline.com
+https://ebctest.cybersource.com/crm
+https://ebctest.cybersource.com/oauth
