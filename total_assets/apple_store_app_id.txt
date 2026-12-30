@@ -49,6 +49,9 @@ com.anchorfminc.Anchor
 6670536058
 com.wealthsimple.wealthsimple
 com.wealthsimple.predict
+1589071345
+com.boozt.app
+com.boozt.booztlet
 1023499075
 com.security.BatteryCam
 com.anker.AnkerMake
@@ -64,22 +67,3 @@ https://apps.apple.com/us/app/bme-conecta/id6443938949
 926252661
 https://apps.apple.com/no/app/world-app-worldcoin-wallet/id1560859847
 1351179184
-com.trip.ios
-https://apps.apple.com/us/app/bybit-app/id1488296980
-https://apps.apple.com/us/app/3cx/id992045982
-379693831
-1641486558
-Netflix Mobile Application for iOS
-https://apps.apple.com/app/chia-signer/id6504493785 
-1457958492
-id6443932656
-1634080733
-6462308655
-938003185
-Id1406825640
-doordash.DoorDashConsumer
-com.authy
-https://apps.apple.com/us/app/ticketmaster-buy-sell-tickets/id500003565
-https://apps.apple.com/no/app/royal-arena/id1181913144
-1477299281
-943905271

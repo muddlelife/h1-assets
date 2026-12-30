@@ -51,6 +51,9 @@ com.blinkit.bistro
 com.application.zomato.district
 com.wealthsimple
 com.wealthsimple.predict
+om.vodafone.mva
+com.boozt
+com.booztlet
 ro.superbet.sport
 ro.superbet.games
 com.eero.android
@@ -68,24 +71,3 @@ com.ringapp
 https://play.google.com/store/apps/details?id=com.worldcoin
 com.bykea.pk
 com.bykea.pk.partner
-com.trip.android
-https://play.google.com/store/apps/details?id=com.bybit.app&hl=en
-https://play.google.com/store/apps/details?id=com.tcx.sipphone14
-com.audible.application
-com.einnovation.temu
-Netflix Mobile Application for Android
-io.walt.app
-com.meesho.supply
-com.valmo.valmo
-com.valmo.ops
-dif.tech.plata
-com.robinhood.android
-com.robinhood.gateway
-com.robinhood.money
-net.bitstamp.app
-com.robinhood.global Android
-com.dd.doordash
-com.authy.authy
-dk.royalarena.app
-com.wolt.android
-com.wolt.courierapp

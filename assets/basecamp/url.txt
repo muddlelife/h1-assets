@@ -1,3 +1,4 @@
 app.basecamp.com
 launchpad.37signals.com
 world.hey.com
+mcp.basecamp.com
