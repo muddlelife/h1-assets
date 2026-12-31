@@ -15,7 +15,6 @@ developer.gs.com
 goldmansachsindices.com
 marquee.gs.com
 *.ayco.com
-*.gspublishing.com
 *.gs.de
 *.goldmanpfm.com
 apigw.foliofn.com

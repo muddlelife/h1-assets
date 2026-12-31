@@ -1,3 +1,2 @@
 *.semrush.com
 *.semrush.net
-*.prowly.com
